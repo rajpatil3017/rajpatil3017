@@ -6,7 +6,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/raj-patil-b89713235/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge)](mailto:patilraj00071@gmail.com)
 
-![Profile](https://github.com/rajpatil3017.png)
+
 
 ---
 
