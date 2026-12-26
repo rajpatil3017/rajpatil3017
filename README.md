@@ -22,18 +22,18 @@
 
 <hr>
 
-<h2>💡 Philosophy & Engineering Mindset</h2>
 
-<p align="center">
-  <i>"Security is not just about preventing threats. It is about understanding traffic, identifying risks, and building resilient networks."</i>
-</p>
+---
 
-<p align="center">
-  Validate the policy.<br>
-  Trace the traffic.<br>
-  Identify the root cause.<br>
-  Secure the infrastructure.
-</p>
+## 💡 Philosophy & Engineering Mindset
+
+> "Secure the network. Understand the traffic. Solve the root cause."
+
+- **Security First:** Prioritize secure network architecture and firewall policies.
+- **Root Cause Analysis:** Investigate issues instead of applying temporary fixes.
+- **Continuous Learning:** Keep improving expertise in Fortinet and network security.
+- **Operational Excellence:** Focus on stability, availability, and reliable infrastructure.
+
 
 <hr>
 
@@ -50,7 +50,32 @@ My areas of focus include:
 - Data center networking and infrastructure security
 
 
+
 ---
+
+## 🖥️ Security Operations Terminal
+
+```bash
+┌──(raj㉿security-lab)-[~]
+└─$ whoami
+
+Senior TAC Security Engineer
+
+└─$ focus --areas
+
+[+] Fortinet Firewall Engineering
+[+] Network Security Operations
+[+] Cisco Switching & Routing
+[+] Incident Troubleshooting
+[+] Root Cause Analysis
+
+└─$ mission
+
+Secure | Monitor | Investigate | Resolve
+```
+
+---
+
 
 ## 🛠️ Enterprise Technology Matrix
 
@@ -85,7 +110,80 @@ Security Monitoring · Incident Triage · Log Analysis · Escalation Management
 
 Packet Analysis · Traffic Debugging · Root Cause Analysis · SLA Management
 
+
+## 🔐 Cybersecurity Principles
+
+| Security Principle | Practical Focus |
+|---|---|
+| Defense in Depth | Multiple layers of network security |
+| Least Privilege | Restrict unnecessary access |
+| Network Segmentation | Control inter-VLAN traffic |
+| Zero Trust | Verify every access request |
+| Continuous Monitoring | Analyze logs and network events |
+| Incident Response | Investigate and resolve security incidents |
+
+
 ---
+
+## 🌐 Enterprise Network Security Architecture
+
+```text
+                   INTERNET
+                       |
+                [ EDGE FIREWALL ]
+                       |
+                 [ SECURITY GATEWAY ]
+                       |
+              +--------+--------+
+              |                 |
+           DMZ ZONE         INTERNAL LAN
+              |                 |
+        Public Services     CORE SWITCH
+                                |
+                    +-----------+-----------+
+                    |                       |
+                 USER VLAN              SERVER VLAN
+                    |                       |
+                Endpoints              Applications
+                    |
+              NETWORK MONITORING
+                    |
+                 SIEM / LOGS
+```
+
+--
+
+## 🏛️ Core Architectural Pillars
+
+| Pillar | Engineering Focus |
+|---|---|
+| 🔐 Network Security | Firewall policies, NAT, VPN, threat prevention |
+| 🌐 Network Infrastructure | Routing, switching, VLAN, WAN, MPLS |
+| 🔍 Security Operations | Monitoring, incident triage, log analysis |
+| 🧰 Technical Assistance | TAC escalation, troubleshooting, root cause analysis |
+| 🏢 Data Center Infrastructure | Network architecture, HA, DR, infrastructure resilience |
+
+
+
+## 🚀 Featured Engineering Projects
+
+### 🔐 Enterprise Firewall Operations
+- FortiGate firewall policy analysis and troubleshooting.
+- NAT, VPN, routing and connectivity investigation.
+- Firewall health checks and upgrade support.
+
+### 🌐 Enterprise Network Infrastructure
+- Cisco switching and routing operations.
+- VLAN, STP, HSRP and WAN troubleshooting.
+- Branch network connectivity and ISP coordination.
+
+### 🏢 Data Center & Infrastructure Security
+- Data center network infrastructure support.
+- High availability and disaster recovery concepts.
+- Network security and infrastructure troubleshooting.
+
+---
+
 
 
 ## 🛡️ Security & Network Technology Stack
@@ -182,3 +280,9 @@ working_principle: |
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:075985,100:0ea5e9&height=100&section=footer" width="100%" alt="Footer">
 </p>
+
+
+---
+
+
+---
