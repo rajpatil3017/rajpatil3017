@@ -96,12 +96,12 @@ working_principle: |
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rajpatil3017&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Raj's GitHub stats">
+  <img height="165" src="https://ggithub-stats-extended.vercel.app/api?username=rajpatil3017&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Raj's GitHub stats">
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=rajpatil3017&theme=tokyonight&hide_border=true" alt="Raj's contribution streak">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajpatil3017&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rajpatil3017&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
 </p>
 
 ---
