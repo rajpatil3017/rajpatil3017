@@ -2,8 +2,9 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:075985,100:0ea5e9&height=190&section=header&text=Raj%20Patil&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Network%20Security%20%7C%20Fortinet&descAlignY=60&descSize=17" width="100%" alt="Raj Patil - Cybersecurity and Network Security" />
 </p>
-
-<h3 align="center">Senior TAC Security Engineer | Network Security | Fortinet</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Raj+Patil;Senior+TAC+Security+Engineer;Network+Security+%7C+Fortinet;Firewall+Engineering+%7C+Troubleshooting" />
+</p>
 
 <p align="center">
   <b>Fortinet</b> · Network Security · Firewall Engineering · Technical Assistance Center
