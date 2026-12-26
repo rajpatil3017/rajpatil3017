@@ -20,7 +20,22 @@
   <a href="mailto:patilraj00071@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
+<hr>
+
+<h2>💡 Philosophy & Engineering Mindset</h2>
+
+<p align="center">
+  <i>"Security is not just about preventing threats. It is about understanding traffic, identifying risks, and building resilient networks."</i>
+</p>
+
+<p align="center">
+  Validate the policy.<br>
+  Trace the traffic.<br>
+  Identify the root cause.<br>
+  Secure the infrastructure.
+</p>
+
+<hr>
 
 ## 🧭 About Me
 
@@ -34,7 +49,44 @@ My areas of focus include:
 - Network monitoring, incident analysis, and escalation management
 - Data center networking and infrastructure security
 
+
 ---
+
+## 🛠️ Enterprise Technology Matrix
+
+### 🔥 Network Security & Firewall Engineering
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white">
+  <img src="https://img.shields.io/badge/FortiGate-Firewall-red?style=for-the-badge">
+</p>
+
+FortiGate · Firewall Policies · NAT · VPN · HA · SD-WAN · FortiAnalyzer
+
+### 🌐 Network Infrastructure & Routing
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white">
+  <img src="https://img.shields.io/badge/Networking-Infrastructure-blue?style=for-the-badge">
+</p>
+
+Routing · Switching · VLAN · STP · HSRP · VPC · WAN · LAN · MPLS
+
+### 🛡️ Security Operations
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SOC-Security_Operations-2E8B57?style=for-the-badge">
+  <img src="https://img.shields.io/badge/SIEM-Log_Analysis-6A5ACD?style=for-the-badge">
+</p>
+
+Security Monitoring · Incident Triage · Log Analysis · Escalation Management
+
+### ⚙️ Troubleshooting & Technical Operations
+
+Packet Analysis · Traffic Debugging · Root Cause Analysis · SLA Management
+
+---
+
 
 ## 🛡️ Security & Network Technology Stack
 
