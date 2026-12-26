@@ -3,20 +3,20 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:075985,100:0ea5e9&height=190&section=header&text=Raj%20Patil&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Network%20Security%20%7C%20Fortinet&descAlignY=60&descSize=17" width="100%" alt="Raj Patil - Cybersecurity and Network Security" />
 </p>
 
-<h3 align="center">Senior TAC Security Engineer | Cybersecurity | Network Security</h3>
+<h3 align="center">Senior TAC Security Engineer | Network Security | Fortinet</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Fortinet+Firewall+Operations;Network+Security+%26+Troubleshooting;Cisco+Switching+%26+Routing;Security+Operations+%26+Technical+Escalations" alt="Typing animation" />
+  <b>Fortinet</b> · Network Security · Firewall Engineering · Technical Assistance Center
+</p>
+
+<p align="center">
+  Securing enterprise networks through firewall troubleshooting, network security operations, incident analysis, and infrastructure optimization.
 </p>
 
 <p align="center">
   <a href="https://rajpatil3017.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/raj-patil-b89713235/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:patilraj00071@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
-<p align="center">
-  <img src="raj-patil.jpg" width="190" height="190" alt="Raj Patil" style="border-radius:50%; object-fit:cover;" />
 </p>
 
 ---
