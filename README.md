@@ -1,57 +1,131 @@
-# Raj Patil
+<!-- Animated header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:075985,100:0ea5e9&height=190&section=header&text=Raj%20Patil&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Network%20Security%20%7C%20Fortinet&descAlignY=60&descSize=17" width="100%" alt="Raj Patil - Cybersecurity and Network Security" />
+</p>
 
-### Senior TAC Security Engineer | Cybersecurity | Network Security
+<h3 align="center">Senior TAC Security Engineer | Cybersecurity | Network Security</h3>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge)](https://rajpatil3017.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/raj-patil-b89713235/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge)](mailto:patilraj00071@gmail.com)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Fortinet+Firewall+Operations;Network+Security+%26+Troubleshooting;Cisco+Switching+%26+Routing;Security+Operations+%26+Technical+Escalations" alt="Typing animation" />
+</p>
 
+<p align="center">
+  <a href="https://rajpatil3017.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/raj-patil-b89713235/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:patilraj00071@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
+<p align="center">
+  <img src="raj-patil.jpg" width="190" height="190" alt="Raj Patil" style="border-radius:50%; object-fit:cover;" />
+</p>
 
 ---
 
-## About Me
+## 🧭 About Me
 
-I am a cybersecurity and network security professional focused on enterprise network infrastructure, firewall operations, security troubleshooting, and technical escalation.
+I am a cybersecurity and network security professional focused on enterprise network infrastructure, firewall operations, security troubleshooting, and technical escalations.
 
-My areas of work and learning include:
+My areas of focus include:
 
-- Enterprise firewall administration and troubleshooting
-- Fortinet security solutions and FortiGate operations
-- Cisco switching, routing, and network infrastructure
+- Enterprise firewall administration, policy analysis, and troubleshooting
+- Fortinet FortiGate operations, security policies, NAT, VPN, and upgrade support
+- Cisco switching, routing, VLANs, and network infrastructure
 - Network monitoring, incident analysis, and escalation management
 - Data center networking and infrastructure security
 
-## Technical Skills
+---
 
-| Domain | Technologies and Skills |
+## 🛡️ Security & Network Technology Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet">
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco">
+  <img src="https://img.shields.io/badge/Networking-0F766E?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
+</p>
+
+| Domain | Technologies & Skills |
 |---|---|
-| Network Security | FortiGate, Firewall Policies, NAT, VPN |
-| Networking | Cisco, VLAN, STP, Routing, Switching |
-| Security Operations | Monitoring, Incident Triage, Troubleshooting |
+| Network Security | FortiGate, Firewall Policies, NAT, VPN, Security Troubleshooting |
+| Networking | Cisco, VLAN, STP/RSTP, Routing, Switching |
+| Security Operations | Monitoring, Incident Triage, Log Analysis, Escalations |
 | Infrastructure | Data Center Networking, Network Operations |
 | Tools | Wireshark, Nmap, CLI Troubleshooting |
 
-## Professional Focus
+---
 
-- Fortinet firewall configuration and troubleshooting
-- Network security operations and technical escalations
-- Enterprise network infrastructure support
-- Firewall upgrades, health checks, and connectivity analysis
-- Continuous learning in cybersecurity and network defense
+## ⚙️ Engineering Focus
 
-## Portfolio
-
-Explore my professional background, technical experience, and projects:
-
-**[Visit My Portfolio](https://rajpatil3017.github.io/)**
-
-## Connect With Me
-
-- LinkedIn: [Raj Patil](https://www.linkedin.com/in/raj-patil-b89713235/)
-- Email: [patilraj00071@gmail.com](mailto:patilraj00071@gmail.com)
-- Website: [rajpatil3017.github.io](https://rajpatil3017.github.io/)
+- Firewall policy review and traffic-flow troubleshooting
+- FortiGate health checks, upgrades, and operational support
+- WAN connectivity and ISP coordination
+- VLAN, trunk, routing, and switching troubleshooting
+- Incident ownership, technical documentation, and SLA-driven escalation
 
 ---
 
-*Securing Networks. Troubleshooting Challenges. Building Reliable Infrastructure.*
+## 💻 Engineering Notes
+
+```yaml
+# ~/profile/engineer.yml
+engineer:
+  name: "Raj Patil"
+  focus:
+    - "Cybersecurity & Network Security"
+    - "Fortinet Firewall Operations"
+    - "Cisco Networking"
+    - "Technical Escalation"
+
+operations:
+  priorities:
+    - "Secure network connectivity"
+    - "Reliable firewall operations"
+    - "Structured incident troubleshooting"
+    - "Clear technical documentation"
+
+working_principle: |
+  Understand the traffic.
+  Validate the policy.
+  Trace the path.
+  Resolve the root cause.
+```
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rajpatil3017&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Raj's GitHub stats">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=rajpatil3017&theme=tokyonight&hide_border=true" alt="Raj's contribution streak">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajpatil3017&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+</p>
+
+---
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rajpatil3017/rajpatil3017/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake">
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/raj-patil-b89713235/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://rajpatil3017.github.io/"><img src="https://img.shields.io/badge/Portfolio-Explore-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:patilraj00071@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<p align="center">
+  <i>Secure the network. Understand the traffic. Solve the root cause.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:075985,100:0ea5e9&height=100&section=footer" width="100%" alt="Footer">
+</p>
